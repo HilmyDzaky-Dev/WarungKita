@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Palette Cokelat UMKM -->
+    <color name="primary_color">#5D4037</color> <!-- Brown Dark -->
+    <color name="primary_light">#8D6E63</color> <!-- Brown Light -->
+    <color name="secondary_color">#795548</color> <!-- Brown Medium -->
+    <color name="accent_color">#BCAAA4</color> <!-- Brown Pale -->
+    
+    <color name="background_color">#EFEBE9</color> <!-- Very Light Brown -->
+    <color name="text_primary">#3E2723</color> <!-- Deep Brown -->
+    <color name="text_secondary">#5D4037</color>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WarungKita</string>
+
+    <string name="price_format">Rp %s</string>
+</resources>
